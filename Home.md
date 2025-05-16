@@ -7,4 +7,4 @@ This package provides the description of the CSUN ARCS CoHORT rover, including i
 Below is a list of available launch files in this package:
 
 
-- `View Model`: [.](view_model.launch)
+- `View Model`: [view_model.launch](view_model.launch)
