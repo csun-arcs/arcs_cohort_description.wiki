@@ -49,6 +49,10 @@ Arguments (pass arguments as '<name>:=<value>'):
         If true, launch RViz
         (default: 'true')
 
+    'use_camera':
+        If true, include the camera in the robot description
+        (default: 'true')
+
     'use_lidar':
         If true, include the lidar in the robot description
         (default: 'false')
